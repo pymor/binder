@@ -6,7 +6,7 @@ ARG NB_UID
 
 USER root
 RUN rm -rf /pymor && useradd -d /pymor --shell /bin/bash -u ${NB_UID} -o -c "" -m ${NB_USER}
-RUN pip install git+https://github.com/pymor/pymor@d3cabcee10c670b7e4c07d1b52d9f67b66989e16
+RUN pip install git+https://github.com/pymor/pymor@d2c4b4bd9cb886ccb619f2036ebbab42ba7f7d65
 
 ENV USER=${NB_USER} \
     HOME=/pymor
